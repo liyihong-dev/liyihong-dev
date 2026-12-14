@@ -8,12 +8,11 @@
 
 ## I'm 李易虹
 
+- 😄 来自 **湖北随州**。
 - 🎓 **湖北文理学院 · 软件工程本科在读**（2024.09—2028.06）
 - 🤖 专注 **AI 应用开发、Agent 工作流与多模态 RAG**。
 - 💻 项目实践：[多模态 RAG 知识库智能问答系统](https://github.com/liyihong-dev/multimodal-rag)与[智能招聘管理系统（招聘 Agent）](https://github.com/liyihong-dev/recruitment-agent)。
 - 🛠️ 使用 **Python、FastAPI、LangChain、LangGraph、Vue 3**，关注从前端交互到后端流程的完整实现。
-- 🏆 **计算机设计大赛省级三等奖、计算机能力挑战赛省级三等奖**，校级二等奖学金。
-- 📚 **英语六级（CET-6）457 分**。
 - 🎯 求职方向：**AI 应用开发**。
 
 ---
