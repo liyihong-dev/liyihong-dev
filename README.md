@@ -1,8 +1,22 @@
-# 你好，我是李易虹 👋
+# Hello GitHub Friends 👋
 
-软件工程本科在读，求职方向为 **AI 应用开发**。我关注多模态文档检索和智能体在业务流程中的应用。
+[![GitHub · liyihong-dev](https://img.shields.io/badge/GitHub-liyihong--dev-24292e?style=flat-square&logo=github&logoColor=white)](https://github.com/liyihong-dev)
+![AI 应用开发](https://img.shields.io/badge/AI-%E5%BA%94%E7%94%A8%E5%BC%80%E5%8F%91-c44740?style=flat-square)
+![Agent × RAG](https://img.shields.io/badge/Agent%20%C3%97%20RAG-c44740?style=flat-square)
 
-[多模态 RAG 问答系统](https://github.com/liyihong-dev/multimodal-rag)　·　[智能招聘 Agent](https://github.com/liyihong-dev/recruitment-agent)
+---
+
+## I'm 李易虹
+
+- 🎓 **湖北文理学院 · 软件工程本科在读**（2024.09—2028.06）
+- 🤖 专注 **AI 应用开发、Agent 工作流与多模态 RAG**。
+- 💻 项目实践：[多模态 RAG 知识库智能问答系统](https://github.com/liyihong-dev/multimodal-rag)与[智能招聘管理系统（招聘 Agent）](https://github.com/liyihong-dev/recruitment-agent)。
+- 🛠️ 使用 **Python、FastAPI、LangChain、LangGraph、Vue 3**，关注从前端交互到后端流程的完整实现。
+- 🏆 **计算机设计大赛省级三等奖、计算机能力挑战赛省级三等奖**，校级二等奖学金。
+- 📚 **英语六级（CET-6）457 分**。
+- 🎯 求职方向：**AI 应用开发**。
+
+---
 
 ## 🛠️ 技术栈 | Tech Stack
 
